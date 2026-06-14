@@ -34,7 +34,7 @@ function App() {
     <main className="page-shell">
       <section className="checkout">
         <p className="eyebrow">Corvin demo checkout</p>
-        <h1>Checkout built for fast-growing teams.</h1>
+        <h1>Checkout that explains every charge before you pay.</h1>
         <p className="lede">
           Review your plan, confirm every charge, and complete payment from a
           focused checkout surface.
